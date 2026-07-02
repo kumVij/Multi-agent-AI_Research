@@ -1,0 +1,32 @@
+# ── Core LLM / Agent Frameworks ───────────────────────────────────────────────
+openai>=1.30.0
+python-dotenv>=1.0.0
+
+# ── LangChain (RAG + Orchestration) ──────────────────────────────────────────
+langchain>=0.2.0
+langchain-openai>=0.1.0
+langchain-community>=0.2.0
+langchain-chroma>=0.1.0
+langgraph>=0.1.0
+
+# ── CrewAI (Researcher + Writer Agents) ──────────────────────────────────────
+crewai>=0.30.0
+crewai-tools>=0.4.0
+
+# ── AutoGen (Critic + Reviewer Agents) ───────────────────────────────────────
+pyautogen>=0.2.0
+
+# ── PhiData (Polish + Save Report) ───────────────────────────────────────────
+phidata>=2.4.0
+
+# ── Document Loading & Processing ─────────────────────────────────────────────
+pypdf>=4.0.0
+unstructured>=0.13.0
+tiktoken>=0.7.0
+
+# ── Vector Store ──────────────────────────────────────────────────────────────
+chromadb>=0.5.0
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+pydantic>=2.7.0
+rich>=13.7.0
